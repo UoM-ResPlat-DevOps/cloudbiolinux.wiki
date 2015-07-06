@@ -7,6 +7,10 @@
 * In Post-Creation tab, enter the content of [this file](https://github.com/UoM-ResPlat-DevOps/cloudbiolinux/blob/master/nova_user_data.cfg) as Direct Input. 
 * Wait for instance to get launched and built
 
+### Via the command line:
+
+Use the above nova_user_data.cfg as input to --user-data in your ```nova boot``` command. 
+
 ## Post instance launch
 
 ssh to the VM with the default user biolinux
@@ -21,6 +25,8 @@ fab -f fabfile.py -H localhost install_biolinux
 ```
 
 Then exit and go get yourself a coffee, the installation will take a while! Feel free to disconnect from the VM, as your installation is running in a screen session. 
+
+Note: the above does a full biolinux installation which is huge. For further custom installations (flavours of biolinux, packages etc.) see the full README on: https://github.com/UoM-ResPlat-DevOps/cloudbiolinux
 
 A while later...
 
