@@ -22,7 +22,7 @@ screen
 (hit Enter to acknowledge)
 cd ~/cloudbiolinux
 fab -f fabfile.py -H localhost install_biolinux
-(Ctrl + ] to detach)
+(Ctrl + A + D to detach)
 ```
 
 Then exit and go get yourself a coffee, the installation will take a while! Feel free to disconnect from the VM, as your installation is running in a screen session. 
