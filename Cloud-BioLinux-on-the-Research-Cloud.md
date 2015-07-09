@@ -37,7 +37,7 @@ runcmd:
 
 ### Via the command line:
 
-Use the above nova_user_data.cfg as input to --user-data in your ```nova boot``` command. 
+Use the above cloud-config as input to --user-data in your ```nova boot``` command. 
 
 ## Post instance launch
 
