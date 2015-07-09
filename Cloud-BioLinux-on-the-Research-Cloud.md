@@ -2,7 +2,7 @@
 
 ### Via the Dashboard
 
-* Choose image: NeCTAR Official: Ubuntu 14.04 LTS Trusty x86_64
+* Choose image: NeCTAR Official: Ubuntu 14.04 LTS Trusty amd64
 * Choose a flavor that has a big enough ephemeral disk (this will be mounted as /usr/local)
 * In Post-Creation tab, enter this as Direct Input. 
 ```yaml
